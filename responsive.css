@@ -1,0 +1,29 @@
+@media screen and (max-width: 700px){
+    .carousel .list .item .content{
+        padding: 0;
+    }
+    .carousel .list .item .content h1{
+        font-size: 50px;
+    }
+    .details p{
+        font-size: 17px;
+    }
+    .content h4{
+        margin: 10px 0;
+    }
+    nav{
+        display: none;
+    }
+    .vid-box{
+        margin-top: 0 10px;
+    }
+    .content{
+        top: 10%;
+    }
+    .thumbnail{
+        top: 70%;
+    }
+    .arrows{
+        left: 15%;
+    }
+}
